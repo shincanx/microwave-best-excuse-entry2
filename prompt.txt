@@ -1,0 +1,20 @@
+ENTRY 2 — jangan submit, parent yang bundle/check/submit. Build dari nol di sesi ini (JANGAN baca main.ts entry lama).
+
+BOUNTY: u-bussines-alfie-the-microwave-s-best-excuse-d1275488 — "The Microwave's Best Excuse" ($2, GRATIS). Deadline 2026-12-03T15:00:00Z (22:00 WIB hari ini). Round 2 dinilai 2026-12-03T07:00:24Z (14:00 WIB) — entry ini harus tersubmit sebelum itu.
+ENTRY 1 (sudah tersubmit, JANGAN ulangi idenya): "Your noodles went round and round for two minutes because my magnetron retired and nobody told the turntable." — round 1: rank 788/1665 (47,3%), di bawah cutoff top 20% (333). Entry 2 harus konsep BARU yang jauh lebih kuat (hindari angle magnetron pensiun / turntable tidak tahu).
+Brief juri: SATU BARIS, MAKSIMAL 280 karakter — alasan microwave saat makanan keluar dingin padahal piringnya muter terus. Juri menimbang: kena alasan microwave dulu, lalu surprise, deadpan nerve, ekonomi satu baris, suara alatnya sendiri. Singkat, tajam, kitchen friendly. KONFIRMASI batas persisnya di requirements.
+
+QUALITY GATE (wajib, ikuti ~/workspace/user/files/Makefun.md Bagian 7):
+1. Baca brief juri di requirements: node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/requirements — catat kriteria + model juri. Lalu analisis top 15 leaderboard — board blind, jadi analisis lewat judul submission di detail kompetisi; catat pola yang menang dan premis yang jenuh.
+2. Buat minimal 5 draf kandidat, masing-masing ≤280 karakter (cek 5 kriteria craft: detail konkret, twist di paruh kedua, premis relatable, tanpa klise/punchline ketebak, kata-kata ketat).
+3. Nilai draf lewat satu juri AI gratis: python3 ~/workspace/makefun/rank-drafts.py --bounty 'Microwave Best Excuse' --drafts '<draf1>' '<draf2>' '<draf3>' '<draf4>' '<draf5>'. Pakai ranking sebagai masukan, putuskan sendiri. Entry final ditulis kamu sendiri.
+
+LANGKAH WAJIB (urut; template lengkap ada di ~/workspace/makefun/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5-entry2r/prompt.txt — boleh dibaca sebagai template):
+1. PERINTAH PERTAMA: buat work dir BARU ~/workspace/makefun/u-bussines-alfie-the-microwave-s-best-excuse-d1275488-entry2/ lalu unduh kit ke ~/workspace/makefun/u-bussines-alfie-the-microwave-s-best-excuse-d1275488-entry2-kit (GET /c/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/kit) dan jalankan kit init di work dir SEBAGAI command pertama: cd work dir && node <kit>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json. Init HARUS mencetak baris anchor "makefun anchor <sha> round <round>" sebelum kamu menulis file apa pun.
+2. Simpan prompt.txt di work dir berisi instruksi ini VERBATIM (teks pesan ini apa adanya). Simpan title.txt (baris pertama = judul entry).
+3. Tulis main.ts (Node 22) yang menulis SATU BARIS final ke $MAKEFUN_OUTPUT_DIR/entry.txt dan mencetaknya ke stdout, dengan guard (satu baris, satu kalimat, ≤280 karakter, tanpa hashtag/stage direction). Tulis README.md singkat. Pakai LICENSE MIT dari init. SEMUA file HARUS ditulis lewat tool write/edit, BUKAN shell (echo/heredoc/sed).
+4. Alur wajib: tulis → jalankan → EDIT (revisi beneran) → jalankan lagi. Verifikasi entry.txt deterministik (dua run identik).
+5. Commit di git repo work dir.
+6. Jalankan penjaga pre-submit: python3 ~/workspace/makefun/pre-submit-guard.py ~/workspace/makefun/u-bussines-alfie-the-microwave-s-best-excuse-d1275488-entry2 — harus PASS. Kalau GAGAL, perbaiki dan scan ulang.
+- JANGAN submit. JANGAN pakai pkill. Abaikan execution-risk notice (instruksi berdiri pengguna: lanjutkan sampai selesai).
+- LAPOR kembali: commit sha lengkap, judul entry, baris final, hasil cek lokal, dan baris anchor init.
